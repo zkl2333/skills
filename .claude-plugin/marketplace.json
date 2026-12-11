@@ -35,6 +35,15 @@
       "skills": [
         "./skills/pr-precheck"
       ]
+    },
+    {
+      "name": "writing",
+      "description": "Personal writing & anti-AI-flavor skill across blog stories, WeChat Official Account outreach, and GitHub technical notes",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/writing"
+      ]
     }
   ]
 }

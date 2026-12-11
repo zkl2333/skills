@@ -15,6 +15,7 @@
 | `pr-precheck` | 上游 PR 提交前的尽职调查（查重 / 架构对齐 / 自动机制覆盖检查） | |
 | `web-reader` | 网页正文提取 | MCP wrapper ¹ |
 | `web-search-prime` | Web Search | MCP wrapper ¹ |
+| `writing` | 跨阵地个人写作与去 AI 味规范（个人博客 / 微信公众号 / GitHub 公开技术笔记） | |
 | `zai-mcp-server` | 视觉/OCR/UI→artifact | MCP wrapper ¹ |
 | `zread` | GitHub 仓库文档检索 | MCP wrapper ¹ |
 
